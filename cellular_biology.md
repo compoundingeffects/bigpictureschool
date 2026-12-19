@@ -5,6 +5,8 @@ parent:
 grand_parent:
 nav_order: 
 ---
+<script defer src="/assets/js/tracker.js"></script>
+
 
 # Cell Biology
 

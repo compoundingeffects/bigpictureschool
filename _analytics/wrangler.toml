@@ -1,0 +1,9 @@
+name = "bigpictureschool-analytics"
+main = "worker.mjs"
+compatibility_date = "2025-10-01"
+workers_dev = false
+preview_urls = false
+upload_source_maps = false
+routes = [
+  { pattern = "bigpictureschool.com/analytics/*", zone_name = "bigpictureschool.com" }
+]
