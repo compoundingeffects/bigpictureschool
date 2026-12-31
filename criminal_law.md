@@ -8,36 +8,50 @@ nav_order: 4
 
 # Criminal Law
 
-Criminal law represents the body of legal rules that define conduct so harmful to society that the state must prohibit it through punishment. Unlike civil law, which governs disputes between private parties, criminal law addresses offenses against the collective social order itself.
+## What is criminal law?
 
-Criminal law emerges from several foundational principles that societies develop to maintain order and protect citizens.
+Criminal law sets out which behavior is so harmful to society that the government forbids it and punishes those who do it. Civil law handles disputes between private parties. Criminal law deals with wrongs against the public as a whole.
 
-## The Social Contract Foundation
+It rests on a few basic ideas about keeping order and protecting people.
 
-The legitimacy of criminal law stems from the social contract theory. Individuals surrender certain freedoms to a governing authority in exchange for protection and order. This creates the state's authority to define criminal behavior and impose punishment on behalf of society. Without this foundational agreement, criminal law would lack legitimacy and enforcement power.
+## The social contract
 
-## Essential Components of Criminal Liability
+Why does the government get to punish anyone? One answer is the **social contract**: we give up some freedoms to a governing authority, and in return it gives us protection and order. That bargain lets the government define crimes and punish them on everyone's behalf. Without it, criminal law would lack both legitimacy and force.
 
-Criminal law requires two fundamental elements to establish guilt: actus reus (the guilty act) and mens rea (the guilty mind). This dual requirement ensures that criminal punishment attaches only when someone both commits a prohibited act and possesses the requisite mental state. This principle prevents punishment for mere thoughts or accidental conduct that lacks criminal intent.
+## A guilty act and a guilty mind
 
-## Harm and Deterrence Principles
+Guilt usually takes two ingredients. One is the act itself (in Latin, **actus reus**). The other is a blameworthy state of mind (**mens rea**).
 
-Criminal law typically prohibits conduct that causes or threatens significant harm to individuals or society. The harm principle suggests that criminal sanctions should target behavior that damages others or undermines social functioning. Deterrence theory supports this by positing that criminal punishment prevents future crimes by making potential offenders weigh the costs of criminal behavior against its benefits.
+You can daydream about punching your boss without committing a crime, because you haven't done anything. And if you trip and knock him over by pure accident, you lack the guilty mind.
 
-## Proportionality and Justice
+There are exceptions. For some offenses, such as speeding, doing the act is enough, even if you didn't mean to. These are called strict liability offenses.
 
-The principle of proportionality requires that criminal penalties match the severity of the offense. This ensures that punishment serves justice rather than vengeance, maintaining public confidence in the legal system. Proportionality also prevents excessive state power by limiting punishment to what society deems appropriate for specific crimes.
+## Harm and deterrence
 
-## Due Process and Fair Treatment
+Crimes usually involve causing serious harm, or threatening to. The **harm principle** says punishment should be aimed at behavior that hurts others or damages how society works.
 
-Criminal law incorporates procedural safeguards to protect individual rights against state power. These include presumption of innocence, burden of proof standards, and various constitutional protections. These safeguards recognize that while society needs protection from harmful conduct, individuals deserve fair treatment when accused of crimes.
+Punishment is also meant to discourage future crimes, an idea called **deterrence**. The thinking is that people weigh what they might gain against what it could cost them.
 
-## Categories of Criminal Behavior
+## Making the punishment fit
 
-Criminal law typically addresses three main categories of harmful conduct: crimes against persons (such as assault and murder), crimes against property (including theft and vandalism), and crimes against public order (encompassing behaviors that disrupt social functioning). Each category reflects different types of harm that societies seek to prevent.
+**Proportionality** means the penalty should match the seriousness of the offense. A parking violation shouldn't land you in prison. This keeps punishment about justice instead of revenge, helps the public trust the system, and limits government power.
 
-## The Role of Intent and Culpability
+## Fair treatment for the accused
 
-Criminal law recognizes different levels of mental culpability, from intentional conduct to negligent behavior. This gradation allows the legal system to impose punishment that reflects the defendant's moral blameworthiness, ensuring that those who deliberately harm others face greater consequences than those whose harmful conduct was accidental or careless.
+The government is far more powerful than any one person, so accused people get protections, often called **due process**. You're presumed innocent. The prosecution has to prove its case, in the U.S. "beyond a reasonable doubt." Constitutional rights add further safeguards. Society needs protection from harm, but people accused of causing it deserve a fair shake.
 
-Criminal law thus emerges from the fundamental need to protect society while respecting individual rights, creating a framework that defines prohibited conduct, establishes appropriate punishment, and maintains procedures that ensure fair treatment of all parties involved.
+## Three broad kinds of crime
+
+- **Against people,** such as assault and murder
+- **Against property,** such as theft and vandalism
+- **Against public order,** meaning behavior that disrupts everyday life in the community
+
+Each reflects a different sort of harm that societies try to prevent.
+
+## Degrees of blame
+
+Not every guilty mind is equally guilty. Picture a driver who hits someone. Doing it on purpose is the most blameworthy. Knowingly taking a serious risk, such as racing down a crowded street, is less blameworthy. Carelessly failing to notice a serious danger (**negligence**) is less blameworthy still. The law can scale punishment to match.
+
+## The bottom line
+
+Criminal law tries to protect society while respecting individual rights. It defines what's forbidden, sets the punishment, and lays down procedures meant to treat everyone involved fairly.
