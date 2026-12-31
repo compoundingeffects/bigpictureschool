@@ -8,40 +8,44 @@ nav_order: 3
 
 # Contract Law
 
-Contract law represents the legal framework governing voluntary agreements between parties. At its foundation, contract law serves to facilitate economic exchange and cooperation by providing predictable rules for making and enforcing promises.
+## What is contract law?
 
-## The Core Problem Contract Law Solves
+Contract law is the set of rules for agreements that people choose to make. Its basic job is to help people trade and work together by making clear how promises are made and enforced.
 
-From first principles, contract law addresses a fundamental challenge in human cooperation: how do we ensure that people keep their promises when it benefits society for them to do so? Without enforceable agreements, parties would hesitate to invest time, resources, or effort based on another's promise, severely limiting economic activity and social cooperation.
+## The problem it solves
 
-## Essential Elements Built from Basic Principles
+How do we get people to keep their promises when keeping them is good for society? Suppose you're starting a business and a designer promises to build your website. You might plan your launch around that promise, spend money on ads, and turn down other designers. If promises couldn't be enforced, you'd think twice, and so would everyone else. Far less business and cooperation would happen.
 
-### Voluntary Agreement
+## What makes a contract
 
-Contract law begins with the principle that individuals should be free to arrange their own affairs. This requires genuine consent from all parties, which explains why contracts are void when formed under duress, fraud, or other circumstances that compromise free choice.
+### A free choice
 
-### Mutual Benefit
+People should be able to arrange their own affairs, so each side has to truly agree. That's why someone who was threatened or tricked into a contract can usually cancel it. Lawyers call such a contract **voidable**: it stands unless the wronged person chooses to get out.
 
-For an agreement to merit legal enforcement, both parties must receive something of value. This concept of "consideration" ensures that courts enforce genuine bargains rather than one-sided promises, reflecting the principle that legal intervention should support mutually beneficial exchanges.
+### Something for something
 
-### Clear Terms
+Usually, each side has to give something in return for what it gets. Lawyers call this exchange **consideration**. The designer builds your website because you agree to pay, and you agree to pay to get the website. A friend's promise to give you a free gift someday generally can't be enforced. There are exceptions, though. If you reasonably rely on a promise and lose out as a result, a court may enforce it anyway, under a doctrine called **promissory estoppel**.
 
-Since enforcement requires understanding what was promised, contract law demands sufficient certainty in agreements. Vague or incomplete terms cannot be enforced because courts cannot determine what performance was actually required.
+### Clear terms
 
-### Capacity to Contract
+A court can't enforce a promise if it can't tell what was promised. "I'll do some design stuff for a fair price" is probably too vague. What work, by when, and for how much?
 
-The law recognizes that meaningful consent requires mental capacity and legal standing. This principle protects those who cannot fully understand the consequences of their agreements, such as minors or individuals with cognitive impairments.
+### The ability to agree
 
-## The Enforcement Mechanism
+A binding agreement also requires the mental ability and legal standing to make it. This protects people who may not fully grasp what they're signing up for, such as children or people with certain mental impairments. They can often cancel contracts they've made.
 
-Contract law provides remedies designed to place the injured party in the position they would have occupied if the contract had been performed. This approach, known as expectation damages, reflects the underlying principle that the law should make promises reliable by ensuring that breaking them provides no advantage to the breaching party.
+## When a promise is broken
 
-## Limitations Based on Broader Social Principles
+Breaking a contract is called a **breach**. The usual goal of the remedy is to put the wronged side where it would have been if the promise had been kept. This is known as **expectation damages**.
 
-Contract law incorporates limits that reflect other fundamental legal principles. Agreements that violate public policy, involve illegal activities, or create unconscionable results are unenforceable. These limitations demonstrate that while individual freedom to contract is important, it operates within broader societal constraints.
+Say your designer agreed to do the job for $2,000, then walked away before you paid anything. If hiring a replacement costs $3,000, you could recover the extra $1,000. The idea is to make promises dependable by giving the other side the value of what was promised.
 
-## The Practical Result
+## Where freedom ends
 
-This framework creates a system where parties can make credible commitments to future performance, enabling complex economic relationships, long-term planning, and efficient allocation of resources. By making promises legally binding under predictable conditions, contract law reduces transaction costs and enables the sophisticated commercial relationships that drive modern economies.
+Not every agreement gets enforced. A court won't uphold a deal to do something illegal, one that works against the public good (**public policy**), or one so unfair that it shocks the conscience (**unconscionable**). You're free to make your own deals, but within limits that society sets.
 
-The elegance of contract law lies in how these simple principles combine to create a comprehensive system that balances individual autonomy with social needs, providing the legal infrastructure necessary for complex economic cooperation while respecting fundamental principles of freedom and fairness.
+## Why it matters
+
+Because promises are legally binding under predictable rules, people can commit to doing things in the future. That supports long-term planning, complex business relationships, and putting resources to good use. It also lowers **transaction costs**, the time, money, and worry that go into making a deal.
+
+The beauty of contract law is how a few simple ideas fit together. It respects people's freedom to choose while looking after society's needs and basic fairness, giving modern economies a foundation for cooperation.
